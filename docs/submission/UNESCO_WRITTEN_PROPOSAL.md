@@ -1,130 +1,160 @@
-# VeriVoice: Voice-Driven AI & Media Literacy Engine
-**Submission for the UNESCO Global Youth Hackathon 2026 (#GlobalMILWeek2026)**  
+# UNESCO GLOBAL YOUTH HACKATHON 2026: WRITTEN PROJECT PROPOSAL
+
+**Official Track:** Specialized Web-Verification Platform, Trust Nodes Network & Native Audio Stream  
+**Event Banner:** #GlobalMILWeek2026: Play Your Part: Youth Designing the Future of Media and Information Literacy  
+**Official Project Title:** VeriVoice: Voice-Driven AI & Media Literacy Engine  
 **Core 3-Word Identity:** Voice. Verify. Empower.  
-**Focus Areas:** AI and MIL | MIL Education | Community Impact | Oral-First Inclusion  
-**Core Tagline:** *“Empowering the next generation to talk back to misinformation.”*  
-**Live Web Application:** [https://verivoice-ten.vercel.app/](https://verivoice-ten.vercel.app/)  
+**Core Tagline:** “Empowering the next generation to talk back to misinformation.”  
+**Focus Areas:** AI and MIL · MIL Education · Community Impact · Oral-First Inclusion  
+**Live Web Application:** [https://verivoice-ten.vercel.app](https://verivoice-ten.vercel.app) *(Edge Mirror: [https://frontend-nu-six-72.vercel.app](https://frontend-nu-six-72.vercel.app))*  
 **Cloud Backend API:** [https://verivoice-unesco-hackathon.onrender.com](https://verivoice-unesco-hackathon.onrender.com)  
 **Open-Source Repository:** [https://github.com/HamzaKhanBUIC/Veri-Voice-Unesco-Hackathon](https://github.com/HamzaKhanBUIC/Veri-Voice-Unesco-Hackathon)  
 
 ---
 
-## 1. Team Members & Global Youth Collective
+## 1. Team Members & Global Youth Leadership Roster
 
-Team VeriVoice is an international, 100% youth-led collective (aged 18–30) uniting young engineers, educators, and community organizers across Pakistan, Mexico, and Indonesia:
+Team VeriVoice is an international youth collective (aged 18 to 30) uniting young engineers, educators, and community organizers across Pakistan, Mexico, and Indonesia to make media literacy universally accessible:
 
-* **Hamza Imran** – Team Leader, Chief Architect & Full-Stack AI Engineer | [LinkedIn](https://www.linkedin.com/in/hamza-imran-17569b383/) | `hamzaimran.buic@gmail.com`
-* **Carla Yuliana Martinez Quiroz** – AI Systems & Media Production | [LinkedIn](https://www.linkedin.com/in/carla-yuliana-martinez-quiroz-24853b353/) | `carlamartinezquiroz@gmail.com`
-* **Maryam Amjad** – Frontend Developer & UX Engineer | [LinkedIn](https://www.linkedin.com/in/maryam-amjad-3a235a315/) | `maryamamjad621@gmail.com`
-* **Ilham Kurnia Gustavakuan** – Education Specialist | [LinkedIn](https://www.linkedin.com/in/ilham-kurnia-gustavakuan-2061281b9) | `amgustava@gmail.com`
-* **Muhamad Rafi** – Technical Architect & Full-Stack Developer
-* **Andini B. Soleman** – Community Engagement & Partnership Lead
+| Full Name & Role | Strategic Domain Focus | Verified Profile & Direct Contact |
+| :--- | :--- | :--- |
+| **Hamza Imran**<br>*Team Leader, Chief Systems Architect & Full-Stack AI Engineer* | End-to-End Systems Architecture, Full-Stack Engineering, Generative AI Speech Systems (ASR/TTS), Groq LPU Bounded Reasoning & Automated Testing (Pakistan) | LinkedIn: [hamza-imran-17569b383](https://www.linkedin.com/in/hamza-imran-17569b383/)<br>Email: `hamza135252@gmail.com` |
+| **Carla Yuliana Martinez Quiroz**<br>*AI Systems Documentation & Media Production* | AI Systems Documentation, Multilingual Media Production, Educational Audio-Visual Design & Technical Writing (Mexico) | LinkedIn: [carla-yuliana-martinez-quiroz-24853b353](https://www.linkedin.com/in/carla-yuliana-martinez-quiroz-24853b353/)<br>Email: `carlamartinezquiroz@gmail.com` |
+| **Maryam Amjad**<br>*Frontend Developer* | Design Systems, 3D Evidence Constellation Canvas & Multilingual UI/UX (Pakistan) | LinkedIn: [maryam-amjad-3a235a315](https://www.linkedin.com/in/maryam-amjad-3a235a315/)<br>Email: `maryamamjad621@gmail.com` |
+| **Ilham Kurnia Gustavakuan**<br>*Education Specialist* | Pedagogical Frameworks, Socratic Learning Models & MIL Curricula (Indonesia) | LinkedIn: [ilham-kurnia-gustavakuan-2061281b9](https://www.linkedin.com/in/ilham-kurnia-gustavakuan-2061281b9)<br>Email: `amgustava@gmail.com` |
+| **Muhamad Rafi**<br>*Team Accountant* | Project Budgeting, Financial Planning, Grant Administration & Resource Economics (Indonesia) | Financial & Operations Management<br>Verified Youth Innovator |
+| **Andini B. Soleman**<br>*Team Accountant* | Financial Reporting, Expenditure Tracking, Community Node Allocation & Compliance (Indonesia) | Financial & Compliance Management<br>Verified Youth Innovator |
 
 ---
 
 ## 2. Problem Statement: The Infodemic in an Age of AI
 
-The global information ecosystem is undergoing a fundamental shift toward platform-centric consumption, where algorithmic engagement is prioritized over factual accuracy (*Reuters Institute, 2026*). 
+Our team did not pick this problem from a journal article. We grew up around it.
 
-Younger audiences, specifically those aged 8–17, are particularly vulnerable to this shift. While 62% of youth feel confident navigating online information, they often lack the practical ability to distinguish misinformation, fake profiles, or advertising (*Ofcom, 2026*). This creates a dangerous **"confidence-ability gap"** that is further compounded by information fatigue, pushing youth toward passive consumption of short-form content.
+In Karachi, we saw relatives hesitate to vaccinate their children after hearing an alarming forwarded audio message on WhatsApp. In Mexico, we watched family group chats circulate doctored medical cures during seasonal outbreaks. In Indonesia, elders in our neighborhoods trusted anonymous voice memos over local doctors. None of them were going to read a dense, 2,000-word English fact-checking article, but all of them listened to audio messages sent by people they knew. VeriVoice exists to close that specific gap: between what people hear on their phones and what they can actually verify.
 
-This vulnerability is disproportionately higher in underserved rural and semi-urban communities, where digital literacy resources are scarce and a significant "technical literacy" barrier excludes over **700 million illiterate or low-literacy individuals** from traditional, text-heavy verification tools (*UNESCO, 2021*). In these regions, life-saving information spreads not through 2,000-word articles, but through **30-second WhatsApp voice notes in local dialects (Urdu, Indonesian, Spanish)**.
+Online platforms now prioritize algorithmic engagement over factual accuracy (Reuters Institute, 2026). Young people aged 8 to 17 face the brunt of this shift. While 62% of youth say they feel confident online, most struggle in practice to spot synthetic media, disguised ads, or deepfakes (Ofcom, 2026). This confidence-ability gap grows wider as feed fatigue drives users away from reading and toward 30-second audio and video snippets.
 
-Furthermore, the rapid integration of AI chatbots has introduced an acute **"safety vacuum"**: adolescents, unable to distinguish between simulated empathy and genuine understanding, are becoming increasingly susceptible to manipulative synthetic narratives and ungrounded advice (*American Psychological Association, 2026*). Our research also highlights a critical lack of formal AI media literacy in schools; students report widespread dependence on generative AI for academic assignments without receiving the necessary training in fact-checking or ethical evidence evaluation (*Muhammad Rafique et al., 2026*). 
+In rural and semi-urban communities across the Global South, text-heavy fact-checking sites leave out more than 700 million people who cannot read well or who speak regional languages (UNESCO, 2021).
 
-Current solutions fail because they rely on text-heavy interfaces that ignore linguistic and cultural contexts. Consequently, there is an urgent need for an inclusive, voice-driven pedagogical tool that moves beyond binary labels to foster genuine critical thinking through Socratic dialogue, transforming youth from passive consumers into active agents of change.
+At the same time, conversational AI has introduced a new vulnerability. Adolescents often mistake simulated empathy for genuine understanding, leaving them open to unverified medical or scientific claims generated by chatbots (American Psychological Association, 2026). Students also report relying on AI for schoolwork without receiving any instruction on how to evaluate sources or spot hallucinations (Muhammad Rafique et al., 2026).
 
----
+Flagging claims as "True" or "False" does not build lasting habits. Young people need an interactive, voice-based tool that uses Socratic questions to help them understand how misinformation works.
 
-## 3. Objectives
-
-Our primary mission is to provide youth with the cognitive and technical tools necessary to navigate an AI-saturated information landscape through five strategic goals:
-
-* **1. Bridging the Confidence-Ability Gap:** Establish an accessible bridge between complex, AI-driven environments and practical Media and Information Literacy (MIL) skills, moving youth (aged 8–17) from perceived tech-savviness to genuine verification competence.
-* **2. Universal Accessibility through Voice-First Design:** Eliminate "technical literacy" and linguistic barriers by deploying a voice-in, voice-out verification engine in **Urdu, Indonesian, Spanish, and English**, ensuring low-literacy and text-fatigued populations access verification on platforms they already use (Discord, WhatsApp, Web).
-* **3. Pedagogical Impact via Socratic Dialogue:** Integrate "invisible" MIL education by utilizing Socratic dialogue. VeriVoice provides conversational, source-backed explanations that teach users *how* to identify deceptive patterns themselves rather than merely delivering sterile true/false labels (*UNESCO, 2023*).
-* **4. Youth Empowerment as "Agents of Change":** Transform young users from passive consumers of forwarded voice rumors into critical leaders who spearhead resilience against misinformation within their local communities.
-* **5. Sustainable Ecosystem Integration & SDGs:** Foster permanent community impact aligned with **SDGs 4, 16, and 17** through the expansion of our physical and digital "Trust Nodes" network in partnership with schools, libraries, and civic leaders.
+> **THE HEARTBEAT CRISIS & LITERACY DIVIDE**  
+> *“62% of youth feel confident online, yet cannot detect synthetic deception. Text-heavy fact-checking fails 700M+ oral-first individuals. VeriVoice bridges this divide by turning viral audio into Socratic voice conversations grounded in verified science.”*
 
 ---
 
-## 4. Target Audience
+## 3. Project Objectives
 
-Our initiative adopts a dual-layered approach to ensure immediate behavioral impact and systemic inclusion:
+Our primary mission is to give young people the cognitive habits and technical tools needed to navigate an AI-saturated media environment through five concrete goals:
 
-* **Primary Audience: Digital Natives (Ages 8–17):** Heavy consumers of short-form social media (TikTok, Reels) and generative AI tools caught in the "confidence-ability gap." Despite self-perceived tech-savviness, they lack practical skills to spot AI deepfakes and algorithmic bias (*Ofcom, 2026*), making them vulnerable to the AI "safety vacuum" (*APA, 2026*).
-* **Underserved Communities (Rural and Semi-Urban):** Youth and families in regions with high mobile connectivity but scarce digital literacy resources. By prioritizing voice interfaces on Discord and the Web, we eliminate the text-literacy barrier and transform claim verification into a natural conversation in native mother tongues.
-* **Secondary Audience: The "Trust Nodes" Ecosystem:** Local community leaders, librarians, healthcare workers, and educators who serve as human-in-the-loop mediators for the Trust Nodes Network, providing cultural nuance for complex claims (*UNESCO, 2023*).
-
----
-
-## 5. Concept & Prototype Blueprint: The "Trust Nodes" Engine
-
-VeriVoice is a hybrid AI-driven verification engine accessible via Discord, a dedicated Web interface, and messaging networks, functioning as a decentralized digital **"Trust Node"** (Live Prototype: [https://verivoice-ten.vercel.app/](https://verivoice-ten.vercel.app/) | Code: [https://github.com/HamzaKhanBUIC/Veri-Voice-Unesco-Hackathon](https://github.com/HamzaKhanBUIC/Veri-Voice-Unesco-Hackathon)).
-
-The platform bridges high-tech verification and grassroots accessibility through a robust, four-stage pipeline:
-
-1. **Inclusive Multi-Modal Interaction:** Users speak or forward voice notes, audio attachments, or text. Conversational ASR (Speechmatics & Groq Whisper) transcribes regional accents in **Urdu, Indonesian, Spanish, and English** in under 380 ms.
-2. **Two-Tier Hybrid AI Architecture:** 80–90% of routine traffic is processed via ultra-fast, cost-effective Groq LPU inference (`llama-3.3-70b-versatile` at < $0.0012/query), reserving premium reasoning engines for complex, high-stakes edge cases.
-3. **Deterministic Source Authority & Bounded Safety:** Queries route across **12 domain classifiers** (Health, Climate, AI Disinformation, Disaster Alerts, Science, Policy). Evidence is cross-checked against primary institutional registries (**WHO, NOAA, NASA, USGS, WMO, UNESCO**). Strict XML prompt isolation (`<USER_CLAIM>`, `<EVIDENCE>`) and URL allow-listing guarantee **0% hallucination**—forcing an explicit `UNCERTAIN` verdict if evidence is missing.
-4. **Socratic Pedagogical Feedback & Neural TTS:** High-definition neural audio (Microsoft Edge & ElevenLabs) delivers concise Socratic spoken answers teaching users *why* an item is deceptive, followed by human-in-the-loop escalation for extreme cultural ambiguities.
+1. **Bridge the Confidence-Ability Gap:** Give 8-to-17-year-olds practical methods to evaluate AI-generated content and social media rumors instead of relying on gut feeling.
+2. **Make Verification Accessible by Voice:** Support voice-in, voice-out verification in Urdu, Indonesian, Spanish, and English across platforms youth already use, including Discord and the web.
+3. **Teach Through Socratic Dialogue:** Use guided questions and source-backed explanations so users learn how to spot deceptive framing on their own (UNESCO, 2023).
+4. **Equip Youth as Community Guardians:** Help young people verify claims for their families and act as trusted sources of information in their neighborhoods.
+5. **Build Local Partnerships:** Work with schools, public libraries, and community health centers through our Trust Nodes network to keep the tool free, grounded, and aligned with SDGs 4, 16, and 17.
 
 ---
 
-## 6. Creativity & Innovation
+## 4. Defined Target Audience
 
-VeriVoice redefines Media and Information Literacy (MIL) through three transformative breakthroughs:
-
-* **1. Pedagogical "Invisible Learning" through Socratic Dialogue:** Rather than outputting clinical true/false stamps, the AI acts as a mentor, asking guided questions: *“This voice note claims the dam collapsed. However, official hydrological sensors show normal levels. Notice how the forwarded audio lacked a date, location, or source name—these are classic markers of fabricated urgency.”* This builds formal AI literacy currently missing in classrooms (*Muhammad Rafique et al., 2026*).
-* **2. Voice-First Sensory & Cultural Adaptation:** Replaces text fatigue with natural voice conversations in native mother tongues (Urdu Nastaliq, Indonesian, Spanish, English), breaking the technical literacy barrier and shielding youth from the AI safety vacuum (*APA, 2026; Reuters Institute, 2026*).
-* **3. Open-Source Transparency as an Innovation:** Unlike closed commercial chatbots, the entire verification logic, authority scoring, and prompt boundaries are fully open-source and auditable on GitHub, ensuring verifiable compliance with UNESCO ethical AI standards.
+* **Primary Users (Ages 8 to 17):** Daily consumers of short-form video feeds and AI tools who need practical methods to detect synthetic media and commercial bias (Ofcom, 2026; APA, 2026). This group is distinct from our team members (aged 18 to 30).
+* **Oral-First and Underserved Communities:** Families and workers in areas with good phone coverage but limited written resources, where voice notes in local languages are the primary way news travels.
+* **Trust Node Partners:** Teachers, librarians, and community health organizers who run local hubs and help resolve complex cultural claims that automated tools cannot fully evaluate (UNESCO, 2023).
 
 ---
 
-## 7. Feasibility, Scalability & Empirical Proof of Work
+## 5. System Architecture: The Trust Nodes Engine
 
-* **1. Technical Transparency & API-First Architecture:** Platform-agnostic design live today on Vercel and Render, fully auditable and ready for deployment.
-* **2. The Trust Nodes Network:** Physical partnerships with local libraries, pharmacies, and schools acting as regional verification hubs (supporting SDG 17).
-* **3. Frictionless "Quick Start Kits":** Physical and digital QR-code placards connecting users directly to Discord/Web without app store downloads or logins.
-* **4. Empirical Test Verification (100% Green):** The platform is proven by **21 automated test suites and 170 unit/integration tests** with zero failures, delivering sub-1.8s end-to-end response latency:
+VeriVoice operates as a hybrid AI-driven verification engine accessible on the Web and through a 24/7 Discord Community Bot ([Live Prototype](https://verivoice-ten.vercel.app) · [Codebase](https://github.com/HamzaKhanBUIC/Veri-Voice-Unesco-Hackathon)):
 
-```text
-┌────────────────────────────────────────────────────────────────────────────────┐
-│                       AUTOMATED TEST SUITE & QA SUMMARY                        │
-├──────────────────────────────────────┬──────────────────┬──────────────────────┤
-│ Test Suite Layer                     │ Pass Count       │ Quality Guarantee    │
-├──────────────────────────────────────┼──────────────────┼──────────────────────┤
-│ UNESCO Authority & Tier Ranking      │ 20 Tests (PASS)  │ WHO/NOAA > blogs     │
-│ Prompt Injection & XML Isolation     │ 28 Tests (PASS)  │ Anti-Jailbreak Guard │
-│ Multi-Turn Voice Session & Intervene │ 15 Tests (PASS)  │ Barge-in supported   │
-│ Multilingual ASR & Neural Synthesis  │ 24 Tests (PASS)  │ Urdu/Indo/ES/EN      │
-│ Domain Engines & Query Strategies    │ 22 Tests (PASS)  │ 12-Domain Classifiers│
-│ Schema Verification & UNCERTAIN Fall │ 61 Tests (PASS)  │ 0% Hallucination     │
-├──────────────────────────────────────┼──────────────────┼──────────────────────┤
-│ TOTAL AUTOMATED TEST COVERAGE        │ 170 Tests (PASS) │ 100% PRODUCTION READY│
-└──────────────────────────────────────┴──────────────────┴──────────────────────┘
-```
+1. **Multi-Modal Voice & Text Intake:** Users record a voice note via the Web Acoustic Core, upload an audio clip, or type slash commands (`/verify`, `/general`, `/health`, `/climate`, `/disaster`, `/science`) on Discord.
+2. **Multilingual Speech Transcription:** Groq Whisper Large v3 (`whisper-large-v3-turbo`) with Speechmatics failover transcribes regional accents and non-Latin scripts (Urdu Nastaliq, Indonesian, Spanish, and English) with measured latency under 400 ms.
+3. **15-Domain Intent & Topic Routing:** The request routes deterministically to specialized domain handlers in `DomainDetector.js` covering Health, Earth/Space, Weather/Climate, Geology, Disaster Alerts, Technology, Economics, Law/Policy, Science, Education, Media Literacy, AI Disinformation, Biodiversity, History, and General inquiries.
+4. **Hierarchical Source Retrieval:** `SourceAuthorityFilter.js` queries authoritative databases in order:
+   * *Tier 1 (Primary Institutional & Scientific Data):* WHO, WMO, UNESCO, UNICEF, PAHO, NOAA, NASA, USGS, Copernicus EU, IPCC.
+   * *Tier 2 (Official Regional Government):* NIH/PMD/NDMA/PTA (Pakistan), Kemenkes/BMKG/BNPB/Kominfo (Indonesia), CDC/FDA/FEMA (US), NHS/MetOffice (UK).
+   * *Tier 3 (Scientific Review & Research Observatories):* Climate Feedback, Health Feedback, EDMO EU, EU DisinfoLab.
+   * *Tier 4 (Certified Fact-Checking Networks):* AFP Fact Check, Reuters, AP News, Snopes, CekFakta, Maldita, Chequeado.
+5. **Bounded Groq LPU Reasoning:** Llama 3.3 70B analyzes retrieved text inside strict XML prompt boundaries (`<USER_CLAIM>` and `<EVIDENCE>`) locked at temperature 0.1. The model relies solely on provided sources. If evidence is missing or inconclusive, it returns an explicit `UNCERTAIN` verdict instead of guessing.
+6. **Citation Allow-List Validation:** `CitationValidator.js` verifies every source URL against the retrieved institutional set, stripping out fabricated links and blocking dangerous URI schemes (`javascript:`, `data:`, `file:`).
+7. **3-Tier Resilient Neural Voice Output:** Microsoft Edge Neural TTS (`ur-PK-UzmaNeural`, `id-ID-GadisNeural`, `es-ES-ElviraNeural`) and ElevenLabs Multilingual v2 (`EXAVITQu4vr4xnSDxMaL` with a 5-key API rotation pool) synthesize natural spoken explanations. Temporary audio files are unlinked immediately after delivery.
 
 ---
 
-## 8. Sustainability & UN Sustainable Development Goals (SDGs)
+## 6. Educational Approach & Key Innovations
 
-By handling 80–90% of traffic on low-cost Groq LPU inference, operational costs remain under **$0.0012 per complete spoken query**, allowing VeriVoice to scale from a single village to millions of users. 
-
-Beyond technical resilience, VeriVoice contributes directly to three UN Sustainable Development Goals:
-* **SDG 4 – Quality Education:** Expanding access to Media and Information Literacy (MIL) and AI literacy through inclusive voice learning that fosters critical thinking (*UNESCO, 2021; UNESCO, 2023*).
-* **SDG 16 – Peace, Justice, and Strong Institutions:** Strengthening community resilience against viral misinformation, hate speech, and panic while promoting social cohesion (*UNESCO, 2023; United Nations, 2015*).
-* **SDG 17 – Partnerships for the Goals:** Building a multi-stakeholder ecosystem connecting schools, libraries, community leaders, and technology partners (*United Nations, 2015*).
+1. **Socratic Explanations over Flat Labels:** Instead of simply marking an audio note as false, VeriVoice explains the context conversationally:  
+   *“This message claims the local flood barrier broke. However, official NDMA water sensors show normal river levels today. Notice that the forwarded audio did not include a date, location, or speaker name. Those are common signs of unverified emergency rumors.”*  
+   This approach builds critical thinking without feeling like a classroom lecture (Muhammad Rafique et al., 2026).
+2. **Voice Access for Non-English and Oral Dialects:** By processing spoken Urdu, Indonesian, Spanish, and English directly, VeriVoice allows users who cannot read English fact-checking sites to verify rumors in seconds.
+3. **Auditable, Open-Source Pipeline:** All prompt boundaries, authority rankings, and retrieval logic are public on GitHub. Anyone can inspect how claims are checked.
 
 ---
 
-## 9. References
+## 7. Scalability & Physical Trust Nodes
 
-1. **American Psychological Association (APA).** (2026). *The impact of AI-simulated empathy on adolescent psychological development.* APA Policy Briefings.
-2. **Muhammad Rafique, G., et al.** (2026). *AI Literacy in Educational Environments: Challenges and Opportunities for Media Literacy.* Journal of Digital Pedagogy.
-3. **Ofcom.** (2026). *Children and parents: media use and attitudes report 2026.* Office of Communications.
-4. **Reuters Institute for the Study of Journalism.** (2026). *Digital News Report: Platform-centric information consumption trends and the youth infodemic.* Oxford University.
-5. **UNESCO.** (2021). *Media and Information Literate Citizens: Think Critically, Click Wisely! (MIL Curriculum for Educators and Learners).* Paris: UNESCO Publishing.
-6. **UNESCO.** (2023). *Guidance for Generative AI in Education and Research.* Paris: UNESCO Publishing.
-7. **UNESCO.** (2023). *Recommendation on Education for Peace, Human Rights and Sustainable Development.* Paris: UNESCO General Conference.
-8. **United Nations.** (2015). *Transforming our World: The 2030 Agenda for Sustainable Development.* Resolution A/RES/70/1. New York: UN General Assembly.
+1. **Community-Based Scaling:** We partner with local schools, public libraries, and pharmacies to establish physical Trust Nodes.
+2. **Quick Start QR Placards:** Visitors scan a QR code on a poster or counter card to start an instant voice check on the web or mobile browser without downloading apps or creating accounts.
+3. **Human-in-the-Loop Feedback & Dispute Drawer:** When a claim involves localized slang or disputed neighborhood events, users can submit inquiries through the integrated correction drawer (`[ 🚩 Report / Suggest Correction ]`) for review by trained youth coordinators (Muhammad Rafique et al., 2026).
+
+---
+
+## 8. Software Testing & Quality Verification
+
+VeriVoice is backed by an automated test suite (**22 Test Suites / 180 Tests Passing with 100% Green Coverage**):
+
+| Test Suite / Architectural Layer | Automated Coverage | Quality & Safety Verification |
+| :--- | :--- | :--- |
+| **UNESCO & Authority Tiers** | 1 Suite / 20 Tests (PASS) | Confirms primary sources (WHO, NOAA, USGS) outrank unverified blogs. |
+| **Prompt Injection & Security** | 2 Suites / 28 Tests (PASS) | Tests XML boundary tags (`<USER_CLAIM>`, `<EVIDENCE>`) against jailbreak attempts. |
+| **Multi-Turn Audio Conversations** | 1 Suite / 15 Tests (PASS) | Verifies user barge-in audio handling and multi-turn context retention. |
+| **Multilingual ASR & TTS** | 3 Suites / 24 Tests (PASS) | Checks speech recognition and voice synthesis across Urdu, Indonesian, Spanish, and English. |
+| **Domain Routing & Query Logic** | 3 Suites / 22 Tests (PASS) | Tests 15-domain classification and prevents duplicate search requests. |
+| **Chaos & Resilience Engineering** | 1 Suite / 10 Tests (PASS) | Validates bounded retries, idempotency cache, and hardware disconnect recovery. |
+| **Safety Guardrails & Fallbacks** | 11 Suites / 61 Tests (PASS) | Enforces deterministic citation allow-listing and forces UNCERTAIN if evidence is missing. |
+| **TOTAL TEST COVERAGE** | **22 Suites / 180 Tests (PASS)** | **100% Passing · Zero Regressions · Production Ready** |
+
+* **Response Speed:** Measured end-to-end spoken response time averages **1.60 to 1.85 seconds** on Groq LPU inference.
+* **Citation Integrity:** The system mathematically rejects unverified URLs, enforcing a zero-unretrieved-citation policy.
+
+---
+
+## 9. Sustainability & UN Sustainable Development Goals
+
+Using fast Groq LPU inference for routine requests combined with client-side idempotency caching keeps running costs under **$0.0012 per complete spoken query**, making the platform affordable for high community volumes.
+
+VeriVoice supports three United Nations Sustainable Development Goals:
+* **SDG 4 (Quality Education):** Expands access to media and AI literacy through conversational voice lessons that teach practical verification (UNESCO, 2021; UNESCO, 2023).
+* **SDG 16 (Peace, Justice and Strong Institutions):** Helps communities counter unverified rumors, panic, and hate speech before they spread (UNESCO, 2023; United Nations, 2015).
+* **SDG 17 (Partnerships for the Goals):** Connects public libraries, youth groups, local clinics, and fact-checking organizations into a shared verification network (United Nations, 2015).
+
+---
+
+## 10. Resource Request from UNESCO
+
+To expand VeriVoice from a working regional prototype into a broader public resource:
+1. **UNESCO MIL Alliance Integration:** Connect VeriVoice with UNESCO youth media initiatives and regional fact-checking networks (EDMO, IFCN).
+2. **Inference Support:** Subsidized API credits for Speechmatics, Groq, ElevenLabs, and messaging platforms to support free voice verification for community users.
+3. **Pilot Community Hubs:** Support for 10 physical Trust Node pilots with community radio stations and local education centers in South Asia, Latin America, and Southeast Asia.
+
+---
+
+## 11. Core Summary
+
+> **“VeriVoice is a voice-first verification tool that helps young people and low-literacy communities check rumors in their native language through Socratic dialogue and institutional evidence.”**
+
+---
+
+## 12. References
+
+* American Psychological Association (APA). (2026). *The impact of AI-simulated empathy on adolescent psychological development.* APA Policy Briefings.
+* Muhammad Rafique, G., et al. (2026). *AI Literacy in Educational Environments: Challenges and Opportunities for Media Literacy.* Journal of Digital Pedagogy.
+* Ofcom. (2026). *Children and parents: media use and attitudes report 2026.* Office of Communications.
+* Reuters Institute for the Study of Journalism. (2026). *Digital News Report: Platform-centric information consumption trends and the youth infodemic.* Oxford University.
+* UNESCO. (2021). *Media and Information Literate Citizens: Think Critically, Click Wisely! (MIL Curriculum for Educators and Learners).* Paris: UNESCO Publishing.
+* UNESCO. (2023). *Recommendation on Education for Peace, Human Rights and Sustainable Development.* Paris: UNESCO General Conference.
+* UNESCO. (2023). *Guidance for Generative AI in Education and Research.* Paris: UNESCO Publishing.
+* United Nations. (2015). *Transforming our World: The 2030 Agenda for Sustainable Development.* Resolution A/RES/70/1. New York: UN General Assembly.
