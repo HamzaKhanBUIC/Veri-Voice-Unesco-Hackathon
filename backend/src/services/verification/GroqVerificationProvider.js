@@ -4,6 +4,16 @@ const FALLBACK_GROQ_KEYS = [
   '[REDACTED_GROQ_KEY]',
   '[REDACTED_GROQ_KEY]',
   '[REDACTED_GROQ_KEY]',
+  '[REDACTED_GROQ_KEY]',
+  '[REDACTED_GROQ_KEY]',
+];
+
+const FALLBACK_MODELS = [
+  'llama-3.3-70b-versatile',
+  'llama-3.1-70b-versatile',
+  'llama-3.1-8b-instant',
+  'qwen-2.5-32b',
+  'mixtral-8x7b-32768',
 ];
 
 /**
@@ -193,6 +203,16 @@ ${formattedEvidence}
             console.warn(`⚠️ Groq key #${keyIndex + 1} quota/rate limited (HTTP ${response.status}). Rotating...`);
             lastError = new Error(`Groq HTTP ${response.status}: ${errText}`);
             continue;
+          }
+          if (response.status === 404 || response.status === 400 && (errText.includes('model') || errText.includes('decommission'))) {
+            console.warn(`⚠️ Groq model '${payload.model}' unavailable (${errText}). Trying fallback model...`);
+            for (const altModel of FALLBACK_MODELS) {
+              if (altModel !== payload.model) {
+                payload.model = altModel;
+                this.model = altModel;
+                break;
+              }
+            }
           }
           throw new Error(`Groq API returned HTTP ${response.status}: ${errText}`);
         }
