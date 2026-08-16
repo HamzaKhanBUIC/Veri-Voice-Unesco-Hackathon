@@ -4,13 +4,10 @@ const ENV_GROQ_KEYS = import.meta.env.VITE_GROQ_API_KEYS
   ? import.meta.env.VITE_GROQ_API_KEYS.split(',').map((k: string) => k.trim()).filter(Boolean)
   : [];
 
-const GROQ_API_KEYS = ENV_GROQ_KEYS.length > 0 ? ENV_GROQ_KEYS : [
-  '[REDACTED_GROQ_KEY]',
-  '[REDACTED_GROQ_KEY]',
-  '[REDACTED_GROQ_KEY]',
-  '[REDACTED_GROQ_KEY]',
-  '[REDACTED_GROQ_KEY]',
-];
+const GROQ_API_KEYS = [
+  ...ENV_GROQ_KEYS,
+  import.meta.env.VITE_GROQ_API_KEY,
+].filter(Boolean);
 
 const PRIMARY_SOURCES_CATALOG: Record<string, EvidenceItem[]> = {
   health: [
@@ -104,11 +101,6 @@ const ENV_ELEVEN_KEYS = import.meta.env.VITE_ELEVENLABS_API_KEYS
 const ELEVENLABS_API_KEYS = [
   ...ENV_ELEVEN_KEYS,
   import.meta.env.VITE_ELEVENLABS_API_KEY,
-  '[REDACTED_ELEVENLABS_KEY]',
-  '[REDACTED_ELEVENLABS_KEY]',
-  '[REDACTED_ELEVENLABS_KEY]',
-  '[REDACTED_ELEVENLABS_KEY]',
-  '[REDACTED_ELEVENLABS_KEY]',
 ].filter(Boolean);
 
 const ELEVENLABS_VOICE_ID = 'EXAVITQu4vr4xnSDxMaL'; // Sarah
