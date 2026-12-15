@@ -1,13 +1,5 @@
 const VerificationProvider = require('./VerificationProvider');
 
-const FALLBACK_GROQ_KEYS = [
-  '[REDACTED_GROQ_KEY]',
-  '[REDACTED_GROQ_KEY]',
-  '[REDACTED_GROQ_KEY]',
-  '[REDACTED_GROQ_KEY]',
-  '[REDACTED_GROQ_KEY]',
-];
-
 const FALLBACK_MODELS = [
   'llama-3.3-70b-versatile',
   'llama-3.1-8b-instant',
@@ -46,9 +38,6 @@ class GroqVerificationProvider extends VerificationProvider {
       const k = process.env[`GROQ_API_KEY_${i}`];
       if (k && k.trim()) keys.push(k.trim());
     }
-
-    // Add fallback keys from rotation pool
-    keys.push(...FALLBACK_GROQ_KEYS);
 
     return Array.from(new Set(keys)).filter((k) => k && !k.includes('your_') && k !== 'placeholder');
   }

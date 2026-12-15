@@ -22,13 +22,6 @@ class WhisperProvider extends SpeechProvider {
     if (process.env.GROQ_API_KEY_2) keys.push(process.env.GROQ_API_KEY_2.trim());
     if (process.env.GROQ_API_KEY_3) keys.push(process.env.GROQ_API_KEY_3.trim());
     if (process.env.GROQ_API_KEY_4) keys.push(process.env.GROQ_API_KEY_4.trim());
-    keys.push(
-      '[REDACTED_GROQ_KEY]',
-      '[REDACTED_GROQ_KEY]',
-      '[REDACTED_GROQ_KEY]',
-      '[REDACTED_GROQ_KEY]',
-      '[REDACTED_GROQ_KEY]'
-    );
     this.apiKeys = [...new Set(keys.filter((k) => k && !k.includes('your_') && k !== 'placeholder'))];
   }
 

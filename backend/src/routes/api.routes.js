@@ -1,6 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 
 const WhisperProvider = require('../services/speech/WhisperProvider');
@@ -17,7 +18,9 @@ const { verifyProtectionMiddleware, ttsProtectionMiddleware } = require('../midd
 const LiveInformationService = require('../services/live/LiveInformationService');
 const liveInformationService = new LiveInformationService();
 
-const tmpDir = path.join(__dirname, '../../tmp');
+const tmpDir = process.env.VERCEL
+  ? path.join(os.tmpdir(), 'verivoice-tmp')
+  : path.join(__dirname, '../../tmp');
 if (!fs.existsSync(tmpDir)) {
   fs.mkdirSync(tmpDir, { recursive: true });
 }
